@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="author" content="United Networks SE">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+
+    <title>Varování &ndash; United Networks SE</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.1/css/bulma.min.css" crossorigin="anonymous" />
+
+    <style type="text/css">
+      body {
+        background: #16638a;
+        background: radial-gradient(105.54% 82.27% at 50% 50%, #16638A 0%, #0C4866 100%);
+        line-height: 1.5;
+        display: flex;
+        min-height: 100vh;
+        flex-direction: column;
+        align-items: space-between;
+        justify-content: center;
+        overflow: auto;
+      }
+
+      html {
+        overflow: auto;
+      }
+
+      a {
+        color:#89E0FF;
+      }
+
+      a:hover,
+      a:focus {
+        color: #ffffff;
+      }
+
+      .title {
+        line-height: 1.5;
+      }
+
+      .subtitle {
+        line-height: 1.6;
+      }
+
+      .icon-danger svg {
+        width: 8rem;
+      }
+
+      .icon-danger {
+        display: block;
+        margin-bottom: 2rem
+      }
+
+      .brand {
+        display: inline-block;
+        margin-bottom: 2rem
+      }
+
+      .contacts {
+        margin-top: 2rem;
+      }
+
+      .contacts a {
+        margin: .5rem
+      }
+
+      .cta .button {
+        margin: 1rem .5rem
+      }
+
+      .cta .notification {
+        margin-top: 2rem;
+        background: #ffffff;
+      }
+
+      .footer {
+        background: transparent;
+      }
+
+      .spinner {
+        margin: 2rem auto;
+        width:70px;
+        text-align: center;
+      }
+      
+      .spinner > div {
+        width:12px;
+        height:12px;
+        background-color: #fff;
+        border-radius:100%;
+        display:inline-block;
+        -webkit-animation: sk-bouncedelay 1.4s infinite ease-in-out both;
+        animation:sk-bouncedelay 1.4s infinite ease-in-out both
+      }
+      
+      .spinner .bounce1 {
+        -webkit-animation-delay: -.32s;
+        animation-delay:-.32s
+      }
+      
+      .spinner .bounce2 {
+        -webkit-animation-delay:-.16s;animation-delay:-.16s
+      }
+      
+      @-webkit-keyframes sk-bouncedelay {
+        0%,100%,80% {
+          -webkit-transform: scale(0)
+        }
+        
+        40% {
+          -webkit-transform:scale(1)
+        }
+      }
+      
+      @keyframes sk-bouncedelay {
+        0%,100%,80% {
+          -webkit-transform:scale(0);
+          transform:scale(0)
+        }
+        
+        40% {
+          -webkit-transform:scale(1);transform:scale(1)
+        }
+      }
+
+      .wb-hidden {
+        display: none !important;
+      }
+    </style>
+
+  <style>.wb-hidden { display: none !important; } .wb-smooth {transition:all .5s;-moz-transition:all .5s;-webkit-transition:all .5s}</style></head>
+  <body>
+    <section class="section is-fullheight">
+      <div class="container has-text-centered" role="alert">
+        <span class="icon-danger">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <title>Nebezpečí!</title>
+            <path fill="#97CD59" d="M505.403 406.394L295.389 58.102c-8.274-13.721-23.367-22.245-39.39-22.245s-31.116 8.524-39.391 22.246L6.595 406.394c-8.551 14.182-8.804 31.95-.661 46.37 8.145 14.42 23.491 23.378 40.051 23.378h420.028c16.56 0 31.907-8.958 40.052-23.379 8.143-14.421 7.89-32.189-.662-46.369zm-28.364 29.978a12.684 12.684 0 01-11.026 6.436H45.985a12.68 12.68 0 01-11.025-6.435 12.683 12.683 0 01.181-12.765L245.156 75.316A12.732 12.732 0 01256 69.192c4.41 0 8.565 2.347 10.843 6.124l210.013 348.292a12.677 12.677 0 01.183 12.764z"/><path fill="#97CD59" d="M256.154 173.005c-12.68 0-22.576 6.804-22.576 18.866 0 36.802 4.329 89.686 4.329 126.489.001 9.587 8.352 13.607 18.248 13.607 7.422 0 17.937-4.02 17.937-13.607 0-36.802 4.329-89.686 4.329-126.489 0-12.061-10.205-18.866-22.267-18.866zM256.465 353.306c-13.607 0-23.814 10.824-23.814 23.814 0 12.68 10.206 23.814 23.814 23.814 12.68 0 23.505-11.134 23.505-23.814 0-12.99-10.826-23.814-23.505-23.814z"/></svg>
+        </span>
+
+        <div class="columns">
+          <div class="column is-half is-offset-one-quarter">
+            <h1 class="is-size-1 title has-text-white">
+              Pozor!
+            </h1>
+            <h2 class="is-size-5 subtitle has-text-white">
+              Pokusili jste se vstoupit na stránku, kterou považujeme za nebezpečnou.
+            </h2>
+            <h3 class="is-size-5 has-text-white">https://arceusx.com:443/</h3>
+            <h3 class="is-size-4 has-text-white">Detekované hrozby: <span id="detected_threats_text">malware,blacklist</span></h3>
+          </div>
+        </div>
+      </div>
+    
+      <div class="container contacts">
+        <div class="columns">
+          <div class="column is-half is-offset-one-quarter has-text-centered content">
+            <p class="is-size-6 has-text-white">
+              Pokud věříte, že jde o chybu, kontaktujte nás prosím na níže uvedených kontaktech.
+            </p>
+
+            <p>
+              <a href="mailto:info@u-n.cz">info@u-n.cz</a>
+              <a href="+420 373 705 705">+420 373 705 705</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container cta">
+        <div class="columns">
+          <div class="column is-half is-offset-one-quarter has-text-centered content">
+            
+            <a class="button is-success is-rounded" id="back_button">Odejít do bezpečí</a>
+            <a id="bypass_button" href="bypass/100.98.127.95/arceusx.com/BFLMPSVZ/"
+              class="button is-danger is-rounded" role="button">Chci přesto pokračovat</a>
+            
+            <div id="popup_needed" class="notification wb-hidden">
+              Pro pokračování, prosím, povolte vyskakovací okna ve vašem prohlížeči.
+            </div>
+            
+            <div class="loading wb-hidden has-text-centered has-text-white" id="loading">
+              <div class="spinner">
+                <div class="bounce1"></div>
+                <div class="bounce2"></div>
+                <div class="bounce3"></div>
+              </div>
+              <p>Pracujeme na přesměrování. Tato operace může chvíli trvat.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <footer class="footer">
+      <div class="content has-text-centered has-text-white">
+        <a href="www.unitednetworks.cz" target="_blank" class="brand">
+          <svg width="165" height="44" viewBox="0 0 165 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <title>United Networks SE</title>
+            <path d="M51.913 14.3641V4.38477H55.9954V14.3137C55.9954 16.9346 57.8099 18.245 61.3883 18.245C65.0172 18.245 66.7812 16.9346 66.7812 14.3137V4.38477H70.8637V14.3137C70.8637 18.6986 67.6884 20.8659 61.3379 20.8659C54.9874 20.8659 51.913 18.6986 51.913 14.3641Z" fill="white"/>
+            <path d="M75.551 20.8155V4.38477H79.6335L91.3265 16.3298V4.38477H95.2578V20.7651H91.1753L79.4823 8.56804V20.7651H75.551V20.8155Z" fill="white"/>
+            <path d="M104.028 4.38477V20.7651H99.9451V4.38477H104.028Z" fill="white"/>
+            <path d="M123.129 4.38477V7.05601H116.779V20.8155H112.696V7.05601H106.346V4.38477H123.129Z" fill="white"/>
+            <path d="M140.568 4.38477V7.00561H129.48V11.1385H140.014V13.8601H129.43V18.1442H140.77V20.7651H125.397V4.38477H140.568Z" fill="white"/>
+            <path d="M144.6 20.8155V4.38477H153.269C160.577 4.38477 164.256 6.95521 164.256 12.1465C164.256 17.8922 160.577 20.7651 153.269 20.7651H144.6V20.8155ZM153.269 18.1442C157.856 18.1442 160.174 16.1282 160.174 12.1465C160.174 8.71924 157.856 7.05601 153.269 7.05601H148.683V18.1442H153.269Z" fill="white"/>
+            <path d="M53.1226 36.591V26.0068H54.4834L63.9588 35.2806V26.0572H64.9164V36.6414H64.0596L54.0298 26.9645V36.6414H53.1226V36.591Z" fill="white"/>
+            <path d="M77.4661 26.0572V26.7124H69.15V30.9461H77.1133V31.6013H69.15V35.9358H77.6173V36.591H68.142V26.0068H77.4661V26.0572Z" fill="white"/>
+            <path d="M89.7641 26.0571V26.7123H84.8752V36.5909H83.8168V26.7123H79.0287V26.0571H89.7641Z" fill="white"/>
+            <path d="M90.1672 26.0571H91.2761L93.5945 35.8853L98.181 26.0571H99.2394L103.977 35.9861L106.598 26.0571H107.606L104.733 36.6413H103.221L98.7354 27.0147L94.1993 36.6413H92.7377L90.1672 26.0571Z" fill="white"/>
+            <path d="M109.572 31.3494C109.572 27.771 111.94 25.9565 116.728 25.9565C121.416 25.9565 123.785 27.771 123.785 31.3494C123.785 34.9279 121.416 36.6919 116.728 36.6919C111.94 36.6919 109.572 34.9279 109.572 31.3494ZM116.728 36.0367C120.66 36.0367 122.625 34.4743 122.625 31.299C122.625 28.1742 120.66 26.6622 116.728 26.6622C112.747 26.6622 110.731 28.2246 110.731 31.299C110.68 34.4239 112.696 36.0367 116.728 36.0367Z" fill="white"/>
+            <path d="M126.456 36.591V26.0068H132.353C134.923 26.0068 136.234 26.8637 136.234 28.5269C136.234 29.9885 134.822 31.0469 132.05 31.6517L136.838 36.591H135.427L130.689 31.7021V31.1981C133.613 30.8957 135.074 30.0389 135.074 28.6277C135.074 27.3677 134.117 26.7124 132.202 26.7124H127.565V36.591H126.456Z" fill="white"/>
+            <path d="M139.762 26.0571V36.6413H138.703V26.0571H139.762ZM149.539 26.0571L142.735 31.0468L149.741 36.5909H148.179L141.677 31.2988V30.8452L148.078 26.0571H149.539V26.0571Z" fill="white"/>
+            <path d="M151.606 36.2383V35.4319C153.118 35.8351 154.731 36.0367 156.545 36.0367C159.519 36.0367 161.031 35.1799 161.031 33.5167C161.031 32.3071 160.073 31.6518 158.108 31.6518H155.184C152.513 31.6518 151.203 30.7446 151.203 28.9806C151.203 26.9646 153.168 25.9565 157.049 25.9565C158.662 25.9565 160.174 26.1077 161.686 26.4102V27.1662C160.174 26.8134 158.662 26.6622 157.049 26.6622C153.874 26.6622 152.261 27.4686 152.261 29.031C152.261 30.291 153.219 30.9462 155.184 30.9462H158.108C160.729 30.9462 162.039 31.803 162.039 33.5167C162.039 35.6335 160.225 36.6919 156.545 36.6919C154.731 36.6919 153.068 36.5407 151.606 36.2383Z" fill="white"/>
+            <path d="M9.07227 10.937C16.834 10.8362 25.251 11.3402 33.0631 12.449V4.38488C25.251 2.31844 16.834 0.856816 9.07227 0V10.937ZM67.5373 13.8603C67.5877 13.9107 67.6381 13.9107 67.6885 13.9611V13.8603H67.5373ZM9.07227 44C16.834 41.1271 25.251 38.8591 33.0631 37.1455V28.8797C25.3014 29.4845 16.8844 30.6438 9.07227 32.4078V44Z" fill="white"/>
+            <path d="M0 16.2291V17.1363V28.1237V29.0309C8.41695 27.2165 17.4891 26.1077 26.5613 25.6541V24.7468V16.9851V16.0779C17.4891 15.4227 9.72738 15.4731 0 16.2291Z" fill="#9FB852"/>
+            </svg>        
+        </a>
+      </div>
+    </footer>
+  
+  <script>
+    window.__WB.trans = {
+        'MALWARE': 'Malware', 'C_AND_C': 'Botnet', 'PHISHING': 'Phishing', 'SPAM': 'Spam',
+        'COMPROMISED': 'Kompromitované', 'COINMINER': 'Těžba kryptoměn'
+    };
+  </script>
+  <script type="text/javascript">/** |TESTS-SEEK-STRING| (do not remove) */
+
+(function () {
+    var bypassCookieName = "wbbp_arceusx.com".replace(
+        /[^a-zA-Z]/g,
+        "_"
+    );
+    var newTabTimeout = false;
+    var classWBExpanded = "wb-expanded";
+
+    var Smooth = {
+        init: function (id) {
+            var el;
+            if (id instanceof HTMLElement) {
+                el = id;
+            } else {
+                el = elementById(id);
+            }
+            if (el === null) {
+                return null;
+            }
+            el.classList.remove("wb-hidden");
+            if (!el.hasAttribute("data-height")) {
+                el.style.display = "block";
+                el.dataset.height = el.offsetHeight + "px";
+                el.classList.add("wb-smooth");
+                el.style.height = "0px";
+            }
+            return el;
+        },
+        expand: function (id) {
+            var el = Smooth.init(id);
+            if (el === null) {
+                return;
+            }
+            setTimeout(function () {
+                el.style.height = el.dataset.height;
+                el.dataset.wbtoggle = "expanded";
+                el.classList.add(classWBExpanded);
+            }, 10);
+        },
+        collapse: function (id) {
+            var el = Smooth.init(id);
+            if (el === null) {
+                return;
+            }
+            el.style.height = "0px";
+            el.dataset.wbtoggle = "collapsed";
+            el.classList.remove(classWBExpanded);
+        },
+    };
+
+    function showElement(el) {
+        if (el === null) {
+            return false;
+        }
+
+        el.classList.remove("wb-hidden");
+
+        return true;
+    }
+
+    function hideElement(el) {
+        if (el === null) {
+            return false;
+        }
+
+        el.classList.add("wb-hidden");
+
+        return true;
+    }
+
+    function leavePage() {
+        if (window.history.length > 0) {
+            window.history.go(-1);
+        }
+        if (typeof window.home == "function") {
+            window.home();
+        } else if (document.all) {
+            // For IE
+            window.location.href = "about:home";
+        }
+        debug("Nowhere to go");
+    }
+
+    function getBypassCookieValue(cookieName) {
+        var name = cookieName + "=";
+        var ca = document.cookie.split(";");
+        var i;
+        var c;
+        for (i = 0; i < ca.length; i++) {
+            c = ca[i];
+            while (c.charAt(0) === " ") {
+                c = c.substring(1);
+            }
+            if (c.indexOf(name) === 0) {
+                return parseInt(c.split("=")[1], 10);
+            }
+        }
+        return false;
+    }
+
+    function tabsOpened() {
+        var cookieVal = getBypassCookieValue(bypassCookieName + "_t");
+        if (cookieVal === false) {
+            return 0;
+        }
+        return cookieVal;
+    }
+
+    function openInNewTab(openedTabs) {
+        debug("Opening in new tab " + openedTabs);
+        var d = createFutureDate(60);
+        document.cookie =
+            bypassCookieName +
+            "_t=" +
+            (openedTabs + 1) +
+            ";path=/;max-age=300;";
+        setTimeoutStart(bypassCookieName, d.getTime());
+
+        var resultW = window.open(
+            "https://arceusx.com:443/",
+            "_blank",
+            "noopener,noreferrer"
+        );
+        if (resultW === null) {
+            debug("Tab open failed");
+        }
+    }
+
+    function setTimeoutStart(cookieName, tabTimeout) {
+        document.cookie =
+            cookieName + "=" + tabTimeout + ";path=/;max-age=300;";
+    }
+
+    function showContact() {
+        showElement(elementById("contact_details"));
+    }
+
+    function onToggle(el, event) {
+        if (event.preventDefault) {
+            event.preventDefault();
+        } else {
+            event.returnValue = false;
+        }
+        var target;
+        if (el.dataset.toggletarget === undefined) {
+            target = el;
+        } else {
+            target = elementById(el.dataset.toggletarget);
+        }
+
+        if (
+            target.dataset.wbtoggle === undefined ||
+            target.dataset.wbtoggle === "collapsed"
+        ) {
+            Smooth.expand(target);
+            el.classList.add(classWBExpanded);
+        } else {
+            Smooth.collapse(target);
+            el.classList.remove(classWBExpanded);
+        }
+    }
+
+    function showLoading() {
+        var loadingEl = elementById("loading");
+        showElement(loadingEl);
+        hideElement(elementById("bypass_button"));
+        hideElement(elementById("bypass_form"));
+        var toHide = document.getElementsByClassName("wb-hide-on-loading");
+        if (toHide.length > 0) {
+            for (var i = 0; i < toHide.length; i++) {
+                hideElement(toHide[i]);
+            }
+        }
+        var toShow = document.getElementsByClassName("wb-show-on-loading");
+        if (toShow.length > 0) {
+            for (var j = 0; j < toShow.length; j++) {
+                showElement(toShow[j]);
+            }
+        }
+
+        if (loadingEl !== null && loadingEl.scrollIntoView !== undefined) {
+            loadingEl.scrollIntoView();
+        }
+    }
+
+    function showEnablePopups() {
+        hideElement(elementById("loading"));
+        showElement(elementById("popup_needed"));
+    }
+
+    function navigateToOriginalTarget() {
+        debug("Navigating to original 'https://arceusx.com:443/'");
+        document.location.replace("https://arceusx.com:443/");
+    }
+
+    function bypassUrl(event) {
+        debug("Bypass clicked");
+        if (event.preventDefault) {
+            event.preventDefault();
+        } else {
+            event.returnValue = false;
+        }
+        showLoading();
+        tryBypass(createFutureDate(5).getTime());
+    }
+
+    function tryBypass(timeoutTimestamp) {
+        debug("Trying bypass, timeout: " + timeoutTimestamp);
+        var d = new Date();
+        if (d.getTime() > timeoutTimestamp) {
+            debug("Timeout reached");
+            navigateToOriginalTarget();
+            return;
+        }
+
+        callBypass(
+            function () {
+                setTimeout(tryBypass.bind(null, timeoutTimestamp), 700);
+            },
+            function () {
+                setTimeoutStart(bypassCookieName, newTabTimeout);
+                setTimeout(navigateToOriginalTarget, 1000);
+            }
+        );
+    }
+
+    function callBypass(onErrorCb, onSuccessCb) {
+        var oXMLHttpRequest = new XMLHttpRequest();
+        oXMLHttpRequest.open(
+            "GET",
+            "bypass/100.98.127.95/arceusx.com/BFLMPSVZ/",
+            true
+        );
+        oXMLHttpRequest.onreadystatechange = function () {
+            if (this.readyState !== 4) {
+                return;
+            }
+            if (this.status === 200) {
+                debug("Bypass API call success");
+                tryCallback(onSuccessCb);
+            } else {
+                debug("Bypass API failed, retrying");
+                tryCallback(onErrorCb);
+            }
+        };
+        oXMLHttpRequest.send(null);
+    }
+
+    function tryCallback(cbFunction) {
+        if (cbFunction !== undefined && cbFunction !== null) {
+            cbFunction();
+        }
+    }
+
+    function addEventListener(el, eventName, handler) {
+        if (el === null) {
+            debug("Failed to attach " + eventName + ", no element");
+            return;
+        }
+        if (el.addEventListener) {
+            el.addEventListener(eventName, handler);
+        } else {
+            el.attachEvent("on" + eventName, function () {
+                handler.call(el);
+            });
+        }
+    }
+
+    function elementById(id) {
+        var el = document.getElementById(id);
+        if (el === null) {
+            debug("Failed to find element " + id);
+        }
+        return el;
+    }
+
+    function prepareBackButton() {
+        addEventListener(elementById("back_button"), "click", leavePage);
+        if (
+            window.history.length < 2 &&
+            typeof window.home !== "function" &&
+            !document.all
+        ) {
+            if (window.__WB === undefined || window.__WB.hide_back !== false) {
+                hideElement(elementById("back_button"));
+            }
+        }
+    }
+
+    function prepareBypassForm(dnsResetDate) {
+        var bypassFormEl = elementById("bypass_form");
+        var bypassPinInputEl = elementById("bypass_pin_input");
+        var bypassPinSubmitEl = elementById("bypass_pin_submit");
+        var loadingEl = elementById("loading");
+
+        if (
+            bypassFormEl === null ||
+            bypassPinInputEl === null ||
+            bypassPinSubmitEl === null
+        ) {
+            return;
+        }
+
+        bypassPinSubmitEl.addEventListener("click", (event) => {
+            event.preventDefault();
+
+            fetch(event.target.form.action, {
+                method: "POST",
+                body: new URLSearchParams(n
